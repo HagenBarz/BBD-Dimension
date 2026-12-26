@@ -1,20 +1,11 @@
-# JUCE Projucer build outputs and intermediate files
-Builds/**/build/
-Builds/**/*.o
-Builds/**/*.d
-Builds/**/*.a
-Builds/**/*.so
-Builds/**/*.vst3/
-Builds/**/*.lv2/
-Builds/**/pre_build/
+# JUCE Projucer generated folders (keep *.jucer tracked)
+Builds/
+JuceLibraryCode/
 
-# CMake build directories
+# CMake build directories & local packaging
 build/
 build-cmake/
-
-# Local backup folders and archives
-Source/backup*/
-Source/backup*.zip
+dist/
 
 # IDE & OS files
 .vscode/
@@ -23,9 +14,3 @@ Source/backup*.zip
 *~
 .DS_Store
 Thumbs.db
-
-# SoundFont binary files (if placed in project directory)
-*.sf2
-*.sf3
-*.SF2
-*.SF3
